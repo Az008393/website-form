@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Dave grey" />
+    <meta
+      name="description"
+      content="This page contains all the things i am learning how to create as i learn HTML."
+    />
+    <title>My first page</title>
+    <link rel="icon" href="icons8-html-50.png" type="image/x-icon" />
+    <link rel="stylesheet" href="main.css" type="text/css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>Interesting Learning!</h1>
+
+      <nav>
+        <ul>
+          <li>
+            <a href="#html">Learn HTML</a>
+          </li>
+          <li>
+            <a href="#lists">Understanding Lists.</a>
+            <ol>
+              <a href="#Ordered list">Ordered list</a>
+              <br />
+            </ol>
+            <ol>
+              <a href="#Description list">Description list</a>
+            </ol>
+          </li>
+          <li>
+            <a href="#contact">Contact Me</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <hr />
+
+    <main>
+      <article id="html">
+        <p style="font-size: 30px">
+          <strong>This is my first web page.</strong>
+        </p>
+        <img
+          src="img/Ship.png"
+          alt="Shows a ship"
+          title="I am learning html file"
+          width="300"
+          height="200"
+        />
+        <figcaption>Image of a Ship</figcaption>
+        <!-- note for ourselves-->
+        <!-- TODO Add More Place-->
+
+        <h3 style="color: #981">Lists basics</h3>
+        <h2>I'm also planning a vacation</h2>
+        <section>
+          <h3>HTML5</h3>
+          <!-- UNORDERED LISTS    -->
+          <ul>
+            <p>I've been working hard and <em> really need a gateway</em></p>
+            <p>I live in KS so i <strong>want to visit a beach</strong></p>
+            <p>
+              Abbreviations exposed
+              <abbr title="Mozilla Developer Network">MDN</abbr>
+            </p>
+            <p>I am not working hard <em> and i will do it.</em></p>
+            <p>
+              I live in <abbr title="India">IND</abbr> so i
+              <strong>want to visit a mountain</strong>
+            </p>
+            <p>
+              Abbreviations exposed
+              <abbr title="Mozilla Developer Network">MDN</abbr>
+            </p>
+          </ul>
+        </section>
+
+        <hr />
+
+        <h2>My daily Schedule</h2>
+
+        <section id="lists">
+          <p>Let me tell you how I...</p>
+          <img
+            src="img/car.png"
+            alt="shows a Car"
+            title="This is a car."
+            width="330"
+            height="200"
+            loading="lazy"
+          />
+          <!-- lazy loading technique to help load pages faster, it doesnt load images earlier-->
+          <figcaption>image of a car using figcaption</figcaption>
+
+          <section id="Ordered list">
+            <!-- ORDERED LIST-->
+            <ol>
+              <li>I learn more about web dev</li>
+              <li>I plan my Schedule</li>
+              <li>Another abbreviation <abbr title="Aaquib Zia">AZ</abbr></li>
+              <li>zhnliugckyjfcsdg</li>
+              <li>vscmnkbdcgnh</li>
+              <li>Another abbreviation <abbr title="Zia Ahmed">ZA</abbr></li>
+            </ol>
+          </section>
+        </section>
+      </article>
+      <hr />
+
+      <section id="Description list">
+        <!-- DESCRIPTION LISTS -->
+        <h2>I will do whatever to save myself.</h2>
+        <dl>
+          <dt>North Pole</dt>
+          <!-- description term-->
+          <dd>I hear this is <strong>cold</strong></dd>
+          <!-- description details-->
+
+          <dt>South Pole</dt>
+          <dd>This is also cold.</dd>
+
+          <dt>Mountain Tops</dt>
+          <dd>These are also cold.</dd>
+        </dl>
+      </section>
+    </main>
+    <hr />
+
+    <address>
+      Margitaville Island<br />
+      Cancun<br />
+      Bhaia Petempich<br />
+      77580
+    </address>
+
+    <!-- Lists on a webpage -->
+    <h4>Lists on a web page</h4>
+    <hr />
+
+    <h2>UNDERSTANDING LINKS</h2>
+    <hr />
+
+    <aside>
+      <details>
+        <summary>Guess the <mark>number of hours</mark> i code per day</summary>
+        <p>
+          i start at <time datetime="08:00">8 am </time> and i code for 3 hours.
+        </p>
+      </details>
+    </aside>
+    <hr />
+    <hr />
+    <hr />
+    <h2>Tables</h2>
+    <table>
+      <tr>
+        <th>Company</th>
+        <th>Contact</th>
+        <th>Country</th>
+        <th>place</th>
+      </tr>
+      <tr>
+        <td>Alfreds Futterkiste</td>
+        <td>Maria Anders</td>
+        <td>Germany</td>
+      </tr>
+      <tr>
+        <td>Centro comercial Moctezuma</td>
+        <td>Francisco Chang</td>
+        <td>Mexico</td>
+      </tr>
+    </table>
+    <footer>
+      <hr />
+      <hr />
+      <hr />
+      <!-- Absolute URL-->
+      Another abbreviation
+      <abbr title="Zia Ahmed"
+        ><a href="https://developer.mozilla.org"> ZA </a></abbr
+      >
+      <br />
+      <!-- Relative URL-->
+      <p>
+        &lt;&lt;&lt;&copy;<!-- LT FOR less than and gt for greater than 
+        and copy for copyright symbol-->
+        <a href="about.html">Dave Grey</a> &gt;&gt;&gt;
+      </p>
+      <p>
+        <a href="#">Back to top</a>
+        <!-- back to top using #-->
+      </p>
+      <hr />
+
+      <h1>Adding Images</h1>
+      <p>
+        USING -img src="img/car.png" alt="shows a Car" title = "This is a car."
+        width = "330" height="200" loading="lazy"-
+        <!-- lazy loading technique to help load pages faster, it doesnt load images earlier-->
+      </p>
+    </footer>
+
+    <hr />
+    <hr />
+    <hr />
+    <hr />
+    <hr />
+
+    <h2>Forms & Inputs</h2>
+    <article id="#contact">
+      <h5>22 types of input as follows</h5>
+
+      <h3>Contact Me</h3>
+      <p>I'd really like to hear from you</p>
+
+      <form action="https://httpbin.org/get" method="get">
+
+
+
+        <fieldset>
+            <legend>Personal Info using legend tag</legend>
+
+            <h6>Box using <fieldset>fieldset</fieldset></h6>
+
+        <!-- the text field attribute-->
+         <fieldset>
+        <p>
+          <label for="firstName">First Name:</label>
+          <input
+            type="text"
+            name="firstName"
+            id="firstName"
+            placeholder="Jane"
+            autocomplete="on"
+            required
+            autofocus
+          />
+        </p>
+
+        <p>
+          <label for="lastName">Last Name:</label>
+          <input
+            type="text"
+            name="lastName"
+            id="lastName"
+            placeholder="Smith"
+            autocomplete="on"
+          />
+        </p>
+
+        <!-- the password attribute-->
+        <p>
+          <label for="password">Password:</label>
+          <input
+            type="password"
+            name="password"
+            id="password"
+            placeholder="Secret"
+            required
+          />
+        </p>
+
+        <!-- the phone no. attribute-->
+        <p>
+          <label for="phone">Phone:</label>
+          <input
+            type="number"
+            name="phone"
+            id="phone"
+            placeholder="555-555-5555"
+            pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+            required
+          />
+        </p>
+
+        <!-- the decade attribute-->
+        <p>
+          <label for="decade">Decade:</label>
+          <input
+            type="number"
+            name="decade"
+            id="decade"
+            min="1950"
+            max="2020"
+            step="10"
+            value="1980"
+          />
+        </p>
+
+        <!-- the selection button-->
+        <p>
+          <label for="coffee">Favourite Coffee</label>
+
+          <select name="coffee" id="coffee" moultiple size="4">
+            <optgroup label="Coffees">
+              <option value="regular coffee">regular coffee</option>
+              <option value="Iced coffee">iced coffee</option>
+            </optgroup>
+            <optgroup label="Espresso drinks">
+              <option value="latte coffee">Latte coffee</option>
+              <option value="cappuccino">Cappucinno</option>
+            </optgroup>
+          </select>
+        </p>
+ 
+        <p>
+            <h5>datalist</h5>
+            <label for="coffee">Favourite Coffee:</label>
+            <input type="text" name="coffee" id="coffee" list ="coffee-list">
+            <datalist id="coffee-list">
+                <option value="Coffee">Coffee</option>   
+                <option value="Latte">Latte</option>
+                <option value="espresso">espresso</option>   
+                <option value="cortado">cortado</option> 
+                <option value="americano">americano</option>   
+                <option value="other">other</option>             
+            </datalist>
+        </p>
+        </fieldset>
+
+        <br>
+         <fieldset>
+            <legend>Clickable Button</legend>
+        <!-- the submit clickable button-->
+        <h3>Clickable button</h3>
+        <p>
+          <label for="mouthwash">Mouthwash</label>
+          <input type="button" value="Click me!" />
+        </p>
+        </fieldset>
+        <br>
+        <!-- A form with radio button-->
+         <fieldset>
+            <legend>Radio Button</legend>
+        <h3>Radio Button</h3>
+        <p>
+          <input type="radio" id="html" name="fav_language" value="HTML" />
+          <label for="html">HTML</label><br />
+          <input type="radio" id="css" name="fav_language" value="CSS" />
+          <label for="css">CSS</label><br />
+          <input
+            type="radio"
+            id="javascript"
+            name="fav_language"
+            value="JavaScript"
+          />
+          <label for="javascript">JavaScript</label>
+        </p>
+
+        <!-- reversing the order-->
+        <p>
+          <label for="html">HTML</label>
+          <input
+            type="radio"
+            id="html"
+            name="fav_language"
+            value="HTML"
+          /><br />
+          <label for="css">CSS</label>
+          <input type="radio" id="css" name="fav_language" value="CSS" /><br />
+          <label for="javascript">JavaScript</label>
+          <input
+            type="radio"
+            id="javascript"
+            name="fav_language"
+            value="JavaScript"
+          />
+        </p>
+        </fieldset>
+      <br>
+        <!-- the type checkbox-->
+        <h3>type Checkbox</h3>
+        <fieldset>
+            <legend>Checkbox</legend>
+        <p>
+          <input type="checkbox" id="vehicle1" name="vehicle1" value="Bike" />
+          <label for="vehicle1"> I have a Bike.</label><br />
+          <input type="checkbox" id="vehicle4" name="vehicle4" value="Bike" />
+          <label for="vehicle4"> I have a Bike.</label><br />
+          <input type="checkbox" id="vehicle2" name="vehicle2" value="Car" />
+          <label for="vehicle2"> I have a Car.</label><br />
+          <input type="checkbox" id="vehicle3" name="vehicle3" value="Truck" />
+          <label for="vehicle3">I have a Truck</label><br />
+        </p>
+        </fieldset>
+        <br><br>
+        <fieldset>
+            <legend>Link on w3chools</legend>
+        
+        <h4>input type reset (button) & Submit button down</h4>
+        <label for="fname">First Name:</label><br />
+        <input type="text" id="fname" name="fname" value="John" /><br />
+        <label for="lname">Last Name</label><br />
+        <input type="text" id="lname" name="lname" value="Doe" /><br />
+        <input type="Submit" value="Submit" />
+        <input type="reset" value="reset" />
+        <hr>
+        <button type="submit">Submit the form</button>
+        <button type="reset">Reset the form</button>
+
+        <hr />
+        <h4>date type</h4>
+        <p>
+          <label for="birthday">Birthday:</label>
+          <input type="date" id="birthday" name="birthday" />
+        </p>
+
+        <hr />
+        <h4>date-time local type</h4>
+        <p>
+          <label for="datetime">Birthday:</label>
+          <input type="datetime-local" id="datetime" name="datetime" />
+        </p>
+
+        <hr />
+        <h4>input type email</h4>
+        <p>
+          <label for="eml">enter email:</label>
+          <input type="email" id="eml" name="eml" />
+          <input type="submit" id="eml" name="eml" />
+        </p>
+
+        <hr />
+        <h4>input type image</h4>
+        <p>
+          <label for="datetime">Birthday:</label>
+          <input
+            type="image"
+            src="img.submit.gif"
+            alt="Submit"
+            width="48"
+            height="48"
+          />
+        </p>
+
+        <hr />
+        <h4>input type file</h4>
+        <p>
+          <label for="datetime">Birthday:</label>
+          <input type="file" id="myfile" name="myfile" />
+        </p>
+
+        <hr />
+        <h4>input type hidden</h4>
+        <p>
+          <label for="fname">First Name:</label>
+          <input type="text" id="fname" name="fname" /><br /><br />
+          <input type="hidden" id="custId" name="custId" value="3458" />
+          <input type="submit" value="Submit" />
+        </p>
+
+        <hr />
+        <h4>input type month</h4>
+        <p>
+          <label for="bdaymonth">Birthday Month:</label>
+          <input type="month" id="bdaymonth" name="bdaymonth" />
+        </p>
+
+        <hr />
+        <h4>input type number</h4>
+        <p>
+          <label for="info">Birthday Month:</label>
+          <input type="number" id="info" name="info" min="1" max="12" />
+        </p>
+        <hr />
+        <h4>input type range</h4>
+        <p>
+          <label for="xyz">range:</label>
+          <input type="range" id="xyz" name="xyz" min="0" max="50" />
+        </p>
+
+        <hr />
+        <h4>input type search</h4>
+        <p>
+          <label for="gsearch">Search google:</label>
+          <input type="search" id="gsearch" name="gsearch" />
+        </p>
+
+        <hr />
+        <h4>input type tel</h4>
+        <p>
+          <label for="qwer">Telephone Number:</label>
+          <input
+            type="tel"
+            id="qwer"
+            name="qwer"
+            pattern="[0-9]{3}-[0-9]{2}-[0-9]{3}"
+            placeholder="555-55-555"
+          />
+        </p>
+
+        <hr />
+        <h4>input type time</h4>
+        <p>
+          <label for="appt">Telephone Number:</label>
+          <input type="time" id="appt" name="appt" />
+        </p>
+
+        <hr />
+        <h4>input type URL</h4>
+        <p>
+          <label for="homepage">Url:</label>
+          <input type="url" id="homepage" name="homepage" />
+        </p>
+
+        <hr />
+        <h4>input type Week</h4>
+        <p>
+          <label for="kmpg">week:</label>
+          <input type="week" id="kmpg" name="kmpg" />
+        </p>
+
+        <hr />
+        <h4>input type color</h4>
+        <p>
+          <label for="kmpg">color:</label>
+          <input type="color" id="kmpg" name="kmpg" />
+        </p>
+
+        </fieldset>
+        <br><br><br>
+        <fieldset>
+            <legend>Send me a Note</legend>
+            <label for="message">Your Message:</label>
+            <br>
+            <textarea name="message" id="message" cols="30" rows="10" placeholder = "Type your message here"></textarea>
+        </fieldset>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Button element</legend>
+        
+        <h6>button element</h6>
+        <input type="submit" value="">
+        <button type="submit">Submit the form</button>
+        <button type="submit" formaction="https:httpbin.org/post" formmethod="post">Post</button>
+        <button type="reset">Submit the form</button>
+        </fieldset>
+      </form>
+    </article>
+
+    <hr />
+    <hr />
+    <hr />
+    <hr />
+    <hr />
+  </body>
+</html>

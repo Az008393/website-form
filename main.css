@@ -1,0 +1,19 @@
+html {
+     font-size: 15px;
+    }
+body{
+        background-color : #343;
+        color : whitesmoke;
+}
+p {
+    font-size: verdana;
+}
+a{
+    color : aliceblue;
+}
+a:visited{
+    color : burlywood;
+}
+a:hover , a:active{
+    color : rgb(191, 145, 129);
+}
